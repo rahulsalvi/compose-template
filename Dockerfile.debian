@@ -1,4 +1,4 @@
-FROM debian:13.6
+FROM debian:13.8
 
 RUN mkdir -p /usr/local/share/ca-certificates
 COPY ext/pki/tls/*.crt /usr/local/share/ca-certificates
